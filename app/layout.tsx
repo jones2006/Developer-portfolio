@@ -3,6 +3,7 @@ import Script from "next/script";
 import { IBM_Plex_Sans, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import IntroWrapper from "@/components/IntroWrapper";
+import Snowfall from "@/components/Christmas/Snowfall";
 
 export const metadata: Metadata = {
   title: "Jones | UI/UX Designer & Developer",
@@ -36,6 +37,7 @@ export default function RootLayout({
         className={`${ibmPlex.variable} ${spaceGrotesk.variable} antialiased`}
       >
         <IntroWrapper>{children}</IntroWrapper>
+        <Snowfall />
       </body>
     </html>
   );

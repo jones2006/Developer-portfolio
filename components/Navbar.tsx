@@ -18,7 +18,7 @@ const Navbar = () => {
     <nav className="fixed w-full h-24 flex items-center justify-between px-6 bg-white text-black lg:px-12 md:px-12 z-50 ">
       {/* Logo */}
       <Image
-        src="/icons/logo.svg"
+        src="/icons/logo1.svg"
         alt="image"
         width={120}
         height={25}
